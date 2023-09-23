@@ -2,6 +2,12 @@
 ## Passives
 Each race has a unique passive.
 
+Peparon: Extra super armor
+
+Sapais: Extra arcana
+
+Falur: Increase shadow regen
+
 extra arcana
 faster arcana refill
 more attack when max arcana
@@ -11,17 +17,17 @@ exra super armor
 more parry frames
 # Story
 ## Races
-Peparons = Demon-like race / Pepper, Passive 1 extra arcana bar
+Peparons = Demon-like race / Pepper
 
-Sapais = Spirit-like race / Spice, Passive 1 extra arcana bar
+Sapais = Spirit-like race / Spice
 
-Falur = Human-like race / Bread, Passive 1 extra arcana bar
+Falur = Human-like race / Bread
 ## Characters
 Cinemon = Race: Sapai, Gender: ?
 
-Pota = Race: Bareds, Gender: M
+Wita = Race: Falur, Gender: M
 
-Mufine = Race: Bareds, Gender: F
+Mufin = Race: Falur, Gender: F
 
 Tobisko = Race: Damon, Gender: M
 
