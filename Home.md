@@ -1,17 +1,17 @@
 # Story
 ## Races
-Peparons = Demon-like race
+Peparons = Demon-like race / Pepper
 
-Sapais = Spirit-like race
+Sapais = Spirit-like race / Spice
 
-Bareds = Human-like race
+Bareds = Human-like race / Bread
 ## Characters
-Cinemon = Race: Sapai
+Cinemon = Race: Sapai, Gender: ?
 
-Pota = Race: Bareds
+Pota = Race: Bareds, Gender: M
 
-Mufine = Race: Bareds
+Mufine = Race: Bareds, Gender: F
 
-Tobisko = Race: Damon
+Tobisko = Race: Damon, Gender: M
 
-Behapeno = Race: Damon
+Behapeno = Race: Damon, Gender: M
