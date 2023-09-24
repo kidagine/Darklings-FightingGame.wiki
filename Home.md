@@ -29,6 +29,6 @@ Wita = Race: Falur, Gender: M
 
 Mufin = Race: Falur, Gender: F
 
-Tobisko = Race: Damon, Gender: M
+Tasko = Race: Peparons, Gender: M
 
-Behapeno = Race: Damon, Gender: M
+Behapeno = Race: Peparons, Gender: M
